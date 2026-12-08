@@ -29,7 +29,7 @@
   ]},
 { "hdr": "740", "dbg": true, "cmd": {"22": "4B04"}, "freq": 0.25,
   "signals": [
-    {"id": "SANDERO_VSS_740", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "SANDERO_VSS_740", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "740", "dbg": true, "cmd": {"22": "4B06"}, "freq": 1,
   "signals": [
@@ -429,7 +429,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "2002"}, "freq": 0.25, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
-    {"id": "SANDERO_RPM", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine speed"}
+    {"id": "SANDERO_RPM", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine speed", "suggestedMetric": "engineSpeed"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2003"}, "freq": 1, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
@@ -621,7 +621,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2050"}, "freq": 0.25, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
-    {"id": "SANDERO_VSS_7E0", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "SANDERO_VSS_7E0", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2051"}, "freq": 0.25, "dbgfilter": { "to": 2015, "from": 2017 },
   "signals": [
