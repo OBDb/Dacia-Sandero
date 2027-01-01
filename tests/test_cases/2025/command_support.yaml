@@ -728,3 +728,5 @@ unsupported_commands_by_ecu:
   - DADF.0000DF.227049
   - DADF.0000DF.227050
   - DADF.0000DF.227088
+  "DB33":
+  - DB33.010F:IAT
