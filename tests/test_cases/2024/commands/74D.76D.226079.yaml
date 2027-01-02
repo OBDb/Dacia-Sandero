@@ -1,0 +1,11 @@
+command_id: 74D.76D.226079
+test_cases:
+- expected_values:
+    SANDERO_12V_A: 2
+  response: 76D056260790014
+- expected_values:
+    SANDERO_12V_A: 24
+  response: 76D0562607900F0
+- expected_values:
+    SANDERO_12V_A: 30
+  response: 76D05626079012C

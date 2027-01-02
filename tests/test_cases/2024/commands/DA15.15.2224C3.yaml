@@ -1,0 +1,14 @@
+command_id: DA15.15.2224C3
+test_cases:
+- expected_values:
+    SANDERO_SLOW_ADAPTATIVE_TERM: -12.6215
+  response: 18DAF115056224C35FB0
+- expected_values:
+    SANDERO_SLOW_ADAPTATIVE_TERM: -10.16938
+  response: 18DAF115056224C365F7
+- expected_values:
+    SANDERO_SLOW_ADAPTATIVE_TERM: -9.76196
+  response: 18DAF115056224C36702
+- expected_values:
+    SANDERO_SLOW_ADAPTATIVE_TERM: -8.19029
+  response: 18DAF115056224C36B08

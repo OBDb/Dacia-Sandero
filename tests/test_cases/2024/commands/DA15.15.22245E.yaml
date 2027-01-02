@@ -1,0 +1,14 @@
+command_id: DA15.15.22245E
+test_cases:
+- expected_values:
+    SANDERO_ENG_AIR_LOAD: 0.12897
+  response: 18DAF1150562245E0841
+- expected_values:
+    SANDERO_ENG_AIR_LOAD: 0.953
+  response: 18DAF1150562245E3CFE
+- expected_values:
+    SANDERO_ENG_AIR_LOAD: 0.95313
+  response: 18DAF1150562245E3D00
+- expected_values:
+    SANDERO_ENG_AIR_LOAD: 1.8913
+  response: 18DAF1150562245E790B
