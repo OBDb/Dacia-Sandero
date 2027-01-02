@@ -1,0 +1,11 @@
+command_id: DA15.15.222006
+test_cases:
+- expected_values:
+    SANDERO_TOT_VEH_DIST: 48562
+  response: 18DAF1150662200600BDB2
+- expected_values:
+    SANDERO_TOT_VEH_DIST: 48895
+  response: 18DAF1150662200600BEFF
+- expected_values:
+    SANDERO_TOT_VEH_DIST: 48896
+  response: 18DAF1150662200600BF00

@@ -1,0 +1,14 @@
+command_id: DA15.15.2230DD
+test_cases:
+- expected_values:
+    SANDERO_ENG_ON_TIME_SINCE: 0
+  response: 18DAF115076230DD00000000
+- expected_values:
+    SANDERO_ENG_ON_TIME_SINCE: 0.03342
+  response: 18DAF115076230DD00002EFE
+- expected_values:
+    SANDERO_ENG_ON_TIME_SINCE: 0.17839
+  response: 18DAF115076230DD0000FADB
+- expected_values:
+    SANDERO_ENG_ON_TIME_SINCE: 0.91284
+  response: 18DAF115076230DD000503AF

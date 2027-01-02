@@ -1,0 +1,11 @@
+command_id: DA15.15.2228DC
+test_cases:
+- expected_values:
+    SANDERO_ALTERNATOR_V_SET: 10.6
+  response: 18DAF115056228DC0424
+- expected_values:
+    SANDERO_ALTERNATOR_V_SET: 12.72
+  response: 18DAF115056228DC04F8
+- expected_values:
+    SANDERO_ALTERNATOR_V_SET: 13.58
+  response: 18DAF115056228DC054E

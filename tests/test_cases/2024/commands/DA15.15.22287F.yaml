@@ -1,0 +1,5 @@
+command_id: DA15.15.22287F
+test_cases:
+- expected_values:
+    SANDERO_MEMORIZED_VARIABLE: 39
+  response: 18DAF1150462287F27

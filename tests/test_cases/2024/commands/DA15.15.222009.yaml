@@ -1,0 +1,8 @@
+command_id: DA15.15.222009
+test_cases:
+- expected_values:
+    SANDERO_ATMOSPHERIC_P_DA15: 914
+  response: 18DAF115056220090392
+- expected_values:
+    SANDERO_ATMOSPHERIC_P_DA15: 980
+  response: 18DAF1150562200903D4

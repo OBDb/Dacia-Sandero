@@ -1,0 +1,8 @@
+command_id: DA15.15.2220DE
+test_cases:
+- expected_values:
+    SANDERO_AAT_DA15: 3
+  response: 18DAF115056220DE0AC8
+- expected_values:
+    SANDERO_AAT_DA15: 7.2
+  response: 18DAF115056220DE0AF2

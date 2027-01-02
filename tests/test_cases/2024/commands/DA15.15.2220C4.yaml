@@ -1,0 +1,14 @@
+command_id: DA15.15.2220C4
+test_cases:
+- expected_values:
+    SANDERO_RAW_BOOST_P_SENS: 922
+  response: 18DAF115056220C4039A
+- expected_values:
+    SANDERO_RAW_BOOST_P_SENS: 1022
+  response: 18DAF115056220C403FE
+- expected_values:
+    SANDERO_RAW_BOOST_P_SENS: 1025
+  response: 18DAF115056220C40401
+- expected_values:
+    SANDERO_RAW_BOOST_P_SENS: 1869
+  response: 18DAF115056220C4074D

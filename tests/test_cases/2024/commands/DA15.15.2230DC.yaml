@@ -1,0 +1,11 @@
+command_id: DA15.15.2230DC
+test_cases:
+- expected_values:
+    SANDERO_FUEL_CONS_SINCE_LAST: 0
+  response: 18DAF115076230DC00000000
+- expected_values:
+    SANDERO_FUEL_CONS_SINCE_LAST: 6.654
+  response: 18DAF115076230DC000019FE
+- expected_values:
+    SANDERO_FUEL_CONS_SINCE_LAST: 7.171
+  response: 18DAF115076230DC00001C03

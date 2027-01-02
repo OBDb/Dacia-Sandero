@@ -1,0 +1,11 @@
+command_id: DA15.15.222958
+test_cases:
+- expected_values:
+    SANDERO_BAT_ST_CHG: 90.5
+  response: 18DAF11504622958B5
+- expected_values:
+    SANDERO_BAT_ST_CHG: 91
+  response: 18DAF11504622958B6
+- expected_values:
+    SANDERO_BAT_ST_CHG: 91.5
+  response: 18DAF11504622958B7
